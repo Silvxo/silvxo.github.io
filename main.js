@@ -75,26 +75,6 @@
     })
   );
 
-  // Interactive project filter tabs
-  const filterBtns = $$(".filter-btn");
-  const projCards = $$(".proj-card");
-
-  filterBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const target = btn.dataset.filter;
-      filterBtns.forEach((b) => {
-        const isCurrent = b === btn;
-        b.classList.toggle("active", isCurrent);
-        b.setAttribute("aria-pressed", String(isCurrent));
-      });
-      projCards.forEach((card) => {
-        const cats = (card.dataset.category || "").split(" ");
-        const show = target === "all" || cats.includes(target);
-        card.classList.toggle("is-hidden", !show);
-      });
-    });
-  });
-
   // Copy email
   const status = $("[data-copy-status]");
   $$("[data-copy]").forEach((btn) => {

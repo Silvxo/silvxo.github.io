@@ -529,6 +529,29 @@ button {
   color: var(--fg-soft);
 }
 
+.panel strong {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+.hl {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.inline-link {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  text-underline-offset: 3px;
+  transition: text-decoration-color var(--dur);
+}
+
+.inline-link:hover {
+  text-decoration-color: var(--accent);
+}
+
 .stack-list {
   display: grid;
   gap: 14px;
@@ -740,6 +763,11 @@ button {
   color: var(--fg-soft);
 }
 
+.proj-desc strong {
+  color: var(--fg);
+  font-weight: 600;
+}
+
 .metric-pill {
   font-family: var(--font-mono);
   font-size: 11px;
@@ -748,6 +776,36 @@ button {
   padding: 3px 9px;
   border-radius: var(--radius-pill);
   white-space: nowrap;
+}
+
+.proj-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  margin-top: 16px;
+}
+
+.proj-foot .tag-row {
+  margin-top: 0;
+}
+
+.proj-link {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: opacity var(--dur);
+}
+
+.proj-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 @media (max-width: 720px) {
