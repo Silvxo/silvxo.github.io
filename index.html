@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabriel Silveira — Portfolio Design Comparison</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7fa;
+      --card: #ffffff;
+      --fg: #0d1117;
+      --muted: #5a6375;
+      --line: #dde2ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.55;
+      padding: 48px 20px 72px;
+    }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 36px;
+    }
+    .kicker {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+    h1 {
+      margin: 8px 0 10px;
+      font-size: clamp(28px, 4vw, 42px);
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+    .sub {
+      color: var(--muted);
+      max-width: 48em;
+      margin: 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    @media (max-width: 880px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 14px 32px -24px rgba(10, 15, 30, 0.35);
+    }
+    .swatch {
+      height: 112px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .swatch span {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      opacity: 0.85;
+    }
+    .swatch strong {
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .s1 { background: #ffffff; color: #0a0b10; border-bottom: 3px solid #1a4dff; }
+    .s1 strong span { color: #1a4dff; }
+    .s2 { background: #f8f5ef; color: #161513; border-bottom: 3px solid #c24926; }
+    .s2 strong span { color: #c24926; font-style: italic; }
+    .s3 { background: #0b0e14; color: #edf2f8; border-bottom: 3px solid #34d399; }
+    .s3 strong span { color: #34d399; }
+    .body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 12px;
+    }
+    .body p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    .list {
+      margin: 4px 0 0;
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: #2c3445;
+      display: grid;
+      gap: 5px;
+    }
+    .actions {
+      margin-top: auto;
+      padding-top: 14px;
+      display: flex;
+      gap: 8px;
+    }
+    .btn {
+      flex: 1;
+      text-align: center;
+      padding: 10px 14px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid var(--line);
+      color: var(--fg);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); border-color: var(--fg); }
+    .btn.primary { background: var(--fg); color: #fff; border-color: var(--fg); }
+    .note {
+      margin-top: 28px;
+      padding: 16px 20px;
+      border-radius: 12px;
+      background: #eef2fa;
+      color: #293245;
+      font-size: 14px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      background: rgba(0, 0, 0, 0.06);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="kicker">silvxo.github.io · Design Exploration</div>
+      <h1>Three Portfolio Directions</h1>
+      <p class="sub">All three versions are plain static HTML/CSS/JS, bilingual (EN + PT-BR), and grounded in your CV vault. Pick your favorite (or mix elements from any of them) and we'll promote it to the root for GitHub Pages.</p>
+    </header>
+
+    <div class="grid">
+      <article class="card">
+        <div class="swatch s1">
+          <span>Version 01 · Closest to siteExample.html</span>
+          <strong>Editorial <span>Classic.</span></strong>
+        </div>
+        <div class="body">
+          <p>Crisp white canvas, cobalt blue accents, Young Serif + Hanken Grotesk + DM Mono, and the floating pill navigation bar with sliding indicator &amp; spring EN/PT toggle.</p>
+          <ul class="list">
+            <li>Single-column 780px editorial rhythm</li>
+            <li>Hero with portrait slot &amp; masked title reveal</li>
+            <li>Cobalt featured project card + neutral tile grid</li>
+            <li>Typographic book shelf + copy-email footer</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="v1/index.html">Open EN →</a>
+            <a class="btn" href="v1/pt/index.html">Abrir PT →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="swatch s2">
+          <span>Version 02 · Print-Inspired Studio</span>
+          <strong>Warm <span>Monograph.</span></strong>
+        </div>
+        <div class="body">
+          <p>Warm alabaster paper palette with terracotta accents, Instrument Serif + Plus Jakarta Sans, sticky left-rail index, and a built-in Light/Dark theme switcher.</p>
+          <ul class="list">
+            <li>Asymmetric sticky sidebar with section index</li>
+            <li>Vertical career timeline &amp; Bento project layout</li>
+            <li>High-contrast dark featured SAP card</li>
+            <li>Light + Dark mode toggle persisted in browser</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="v2/index.html">Open EN →</a>
+            <a class="btn" href="v2/pt/index.html">Abrir PT →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="swatch s3">
+          <span>Version 03 · Dark-First Technical</span>
+          <strong>Engineering <span>Blueprint</span></strong>
+        </div>
+        <div class="body">
+          <p>Obsidian blueprint grid with emerald signal accents, Space Grotesk + Inter + JetBrains Mono, a live profile spec card in the hero, and Light/Dark switching.</p>
+          <ul class="list">
+            <li>Hero <code>profile.json</code> spec card (works with or without photo)</li>
+            <li>Interactive project filter tabs (AI, ML, IoT, Robotics)</li>
+            <li>Structured engineering experience cards</li>
+            <li>Terminal-style one-click copy email bar</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="v3/index.html">Open EN →</a>
+            <a class="btn" href="v3/pt/index.html">Abrir PT →</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="note">
+      <strong>Tip:</strong> To preview cleanly with working relative links (including the <code>EN / PT</code> toggles), run <code>python3 -m http.server 8000</code> in this repo and open <code>http://localhost:8000</code>.
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabriel Silveira // Software Developer</title>
+  <meta name="description" content="Gabriel Berwanger Silveira — Software Developer at SAP working on Java Spring Boot microservices, TypeScript/React frontends, Claude Code + MCP agentic tooling, and embedded IoT.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>silvxo // gabriel</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about" data-section="about">About</a>
+        <a href="#projects" data-section="projects">Projects</a>
+        <a href="#beyond" data-section="beyond">Beyond</a>
+        <a href="#contact" data-section="contact">Contact</a>
+      </nav>
+      <div class="controls">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <a href="./" hreflang="en" lang="en" aria-current="true">EN</a>
+          <a href="./pt/" hreflang="pt-BR" lang="pt-BR">PT</a>
+        </div>
+        <button type="button" class="ctrl-btn" data-theme-toggle data-light-label="Light" data-dark-label="Dark">Light</button>
+        <button type="button" class="ctrl-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile menu">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#beyond">Beyond</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap" id="top">
+    <header class="hero">
+      <div>
+        <span class="kicker">SAP · Full-Stack Development &amp; AI Engineering</span>
+        <h1 class="hero-h1">Gabriel <span class="accent">Silveira</span>.</h1>
+        <p class="hero-sub">I build enterprise full-stack software, microservices, and agentic developer workflows at SAP.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="mailto:silveira.b.gabriel@gmail.com?subject=Hello%20Gabriel">Email me →</a>
+          <a class="btn btn-ghost" href="../assets/resume.pdf" download="Gabriel_Silveira_CV.pdf">Download CV ↓</a>
+          <a class="btn btn-ghost" href="https://github.com/Silvxo" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+
+      <aside class="spec-card" aria-label="Portrait of Gabriel Silveira">
+        <div class="spec-bar">
+          <div class="spec-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="mono">profile.jpg</span>
+        </div>
+        <img class="spec-photo" src="../pics/profile.jpg" alt="Portrait of Gabriel Silveira">
+      </aside>
+    </header>
+
+    <section class="section" id="about">
+      <div class="sec-top">
+        <div>
+          <span class="sec-num">01 // OVERVIEW</span>
+          <h2 class="sec-h2">About me.</h2>
+        </div>
+      </div>
+      <div class="about-grid">
+        <div class="panel">
+          <p>At SAP, I work across backend Java Spring Boot microservices, TypeScript/React frontends, 
+            and AI-assisted developer tooling, embedding AI features into products.</p>
+          <p>Before joining SAP, I spent more than 3.5 years developing production C++ and Python embedded software, IoT oriented, for Petrobras, Eletrobras, and Tupy.</p>
+          <p> I'm studying Computer Engineering at Unisinos (expected Dec 2028).</p>
+        </div>
+        <div class="panel">
+          <div class="stack-list">
+            <div class="stack-group">
+              <h3>Full-Stack, Cloud &amp; CI/CD</h3>
+              <p>Java, Spring Boot, TypeScript, React, RESTful APIs, Microservices, Kubernetes, AWS, CI/CD, SQL</p>
+            </div>
+            <div class="stack-group">
+              <h3>Agentic Tooling &amp; Data</h3>
+              <p>Claude Code, MCP (FastMCP), Multi-Agent Systems, SAP Datasphere, Python, PyTorch Forecasting</p>
+            </div>
+            <div class="stack-group">
+              <h3>Languages</h3>
+              <p>English (Fluent), Spanish (Basic), Portuguese (Native)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="sec-top">
+        <div>
+          <span class="sec-num">02 // PROJECTS</span>
+          <h2 class="sec-h2">Selected builds &amp; systems.</h2>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI &amp; Full-Stack</button>
+          <button type="button" class="filter-btn" data-filter="ml" aria-pressed="false">ML &amp; Data</button>
+          <button type="button" class="filter-btn" data-filter="iot" aria-pressed="false">IoT &amp; Embedded</button>
+          <button type="button" class="filter-btn" data-filter="robotics" aria-pressed="false">Robotics</button>
+        </div>
+      </div>
+
+      <div class="proj-grid">
+        <article class="proj-card featured" data-category="ai">
+          <div>
+            <div class="proj-kicker">
+              <span class="mono">SAP // AGENTIC DEV TOOLING</span>
+              <span class="metric-pill">Jira → Service → E2E Tests</span>
+            </div>
+            <h3 class="proj-title">Jira-MCP 1:1 RESTful Endpoint Automation</h3>
+            <p class="proj-desc">Custom Claude Code skill connecting directly to Jira via Model Context Protocol to automate end-to-end 1:1 RESTful endpoint implementation in Java Spring Boot—reducing manual boilerplate across services, controllers, and test suites.</p>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Claude Code</span><span class="tag">MCP</span><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Multi-Agent</span>
+          </div>
+        </article>
+
+        <article class="proj-card" data-category="ml">
+          <div>
+            <div class="proj-kicker">
+              <span class="mono">UPSENSOR R&amp;D // ML</span>
+              <span class="metric-pill">2-week horizon · 3 APIs</span>
+            </div>
+            <h3 class="proj-title">Hydroelectric Inflow Forecasting</h3>
+            <p class="proj-desc">Temporal Fusion Transformer built with PyTorch Forecasting fusing Open-Meteo, NOAA, and ANA APIs to forecast reservoir inflow and hydroelectric energy potential.</p>
+          </div>
+          <div class="tag-row"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">Time Series</span></div>
+        </article>
+
+        <article class="proj-card" data-category="iot">
+          <div>
+            <div class="proj-kicker">
+              <span class="mono">UPSENSOR / TUPY // IOT</span>
+              <span class="metric-pill">24/7 · 10,000+ residents</span>
+            </div>
+            <h3 class="proj-title">Solar Air-Quality Monitoring Station</h3>
+            <p class="proj-desc">Autonomous solar-powered particulate matter and gas sensor system continuously tracking factory emissions to support environmental protection for the surrounding community.</p>
+          </div>
+          <div class="tag-row"><span class="tag">C++</span><span class="tag">Embedded</span><span class="tag">Solar IoT</span></div>
+        </article>
+
+        <article class="proj-card" data-category="robotics">
+          <div>
+            <div class="proj-kicker">
+              <span class="mono">NASA SPACE APPS // HACKATHON</span>
+              <span class="metric-pill">Top 12 / 2,000+ teams</span>
+            </div>
+            <h3 class="proj-title">PING Telepresence Robot</h3>
+            <p class="proj-desc">Global Finalist at the NASA Space Apps Challenge COVID-19 Hackathon—a telepresence robot designed to enable interactive video calls for isolated patients.</p>
+          </div>
+          <div class="tag-row"><span class="tag">Robotics</span><span class="tag">Telepresence</span></div>
+        </article>
+
+        <article class="proj-card" data-category="robotics">
+          <div>
+            <div class="proj-kicker">
+              <span class="mono">OPEN SOURCE // FRC BRAZIL</span>
+              <span class="metric-pill">60+ teams reached</span>
+            </div>
+            <h3 class="proj-title">WPILib Technical Docs in PT-BR</h3>
+            <p class="proj-desc">Led the English-to-Portuguese translation of WPILib's technical documentation (Java, C++, Python), helping Brazilian FIRST Robotics teams learn without language barriers.</p>
+          </div>
+          <div class="tag-row"><span class="tag">WPILib</span><span class="tag">Java / C++ / Python</span><span class="tag">Docs</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="beyond">
+      <div class="sec-top">
+        <div>
+          <span class="sec-num">03 // BEYOND THE CODE</span>
+          <h2 class="sec-h2">Robotics community.</h2>
+        </div>
+      </div>
+      <div class="beyond-grid">
+        <div class="beyond-main">
+          <div class="metrics-row">
+            <div class="metric-card">
+              <span class="metric-kicker">Volunteered at</span>
+              <div class="metric-num">14</div>
+              <div class="metric-txt">Robotics competitions</div>
+              <div class="metric-sub">Judge &amp; 2× Head Referee</div>
+            </div>
+            <div class="metric-card">
+              <span class="metric-kicker">Won</span>
+              <div class="metric-num">7</div>
+              <div class="metric-txt">FIRST Robotics awards</div>
+              <div class="metric-sub">5+ Regionals · 2 World Championships</div>
+            </div>
+          </div>
+          <div class="panel">
+            <p>Active in FIRST Robotics Competition since 2019, first as a competitor for Team #1156 Under Control, involved in software development and outreach topics, and since 2021 as a mentor for my team and volunteering during the events as judge and referee, helping and inspiring generations grow in STEM.</p>
+          </div>
+        </div>
+        <div class="beyond-photo-card">
+          <img class="beyond-photo" src="../pics/me-at-robotics.jpeg" alt="Gabriel Silveira refereeing at a FIRST Robotics Competition">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="sec-top">
+        <div>
+          <span class="sec-num">04 // CONTACT</span>
+          <h2 class="sec-h2">Start a conversation.</h2>
+        </div>
+      </div>
+      <div class="cli-box">
+        <p style="color:var(--fg-soft)">Want to talk about full-stack engineering, agentic workflows, embedded systems, or robotics? Reach out directly by email.</p>
+        <div class="cli-line">
+          <div class="cli-cmd">
+            <span class="cli-prompt">$</span>
+            <a href="mailto:silveira.b.gabriel@gmail.com?subject=Hello%20Gabriel">silveira.b.gabriel@gmail.com</a>
+          </div>
+          <button type="button" class="ctrl-btn" data-copy="silveira.b.gabriel@gmail.com" data-done="Copied!">Copy email</button>
+          <span class="sr-only" aria-live="polite" data-copy-status></span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="../assets/resume.pdf" download="Gabriel_Silveira_CV.pdf">Download CV (PDF) ↓</a>
+          <a class="btn btn-ghost" href="https://github.com/Silvxo" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/gabriel-berwanger-silveira" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© 2026 Gabriel Berwanger Silveira</span>
+      <a href="../index.html">← Compare all 3 versions</a>
+      <a href="#top">top ↑</a>
+    </footer>
+  </main>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
